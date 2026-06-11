@@ -1,9 +1,9 @@
-# Hey there! 👋 I'm kingmask266-alt
+# Hey there! 👋 I'm Lyean Njogu
 
-Welcome to my GitHub profile! I'm a passionate software engineer focused on building scalable applications and exploring modern web technologies.
+Welcome to my GitHub profile! I'm an aspiring software engineer focused on building scalable applications and exploring modern web technologies.
 
-## 🚀 About Me
-
+🚀 About Me
+- Studying Computer Science
 - 🔭 Currently working on full-stack development projects
 - 💻 Skilled in **Java**, **Spring Boot**, and backend architecture
 - 🌱 Always learning new technologies and best practices
@@ -11,11 +11,13 @@ Welcome to my GitHub profile! I'm a passionate software engineer focused on buil
 - 📍 Building projects that make an impact
 
 ## 🛠️ Tech Stack
-
+- C
+- C++
+- Assembly Language
 **Backend:**
 - Java & Spring Boot
 - REST APIs
-- Database Design
+- Database Design(SQL)
 
 **Frontend & Others:**
 - Web Technologies
@@ -38,7 +40,8 @@ A modern flight booking system built with Java Spring Boot. Features include use
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kingmask266-alt&layout=compact&theme=radical)
 
 ## 🎓 Currently Learning
-
+- CI/CD
+- Artificial Intelligence
 - Advanced System Design
 - Microservices Architecture
 - Cloud Deployment Strategies
